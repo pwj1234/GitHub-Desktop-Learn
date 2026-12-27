@@ -24,3 +24,7 @@ g++ -std=c++17 -Wall -Wextra main.cpp -o app.exe
 12 * 4 = 48
 12 / 4 = 3
 ```
+
+## 版本记录
+- v1：加法器
+- v2：四则运算与除零保护
