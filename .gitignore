@@ -1,0 +1,19 @@
+# C++ 编译产物（MinGW-w64 / g++）
+*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+*.out
+*.a
+*.lib
+
+# 构建与 IDE 目录（含 Visual Studio 2026）
+build/
+x64/
+Debug/
+Release/
+.vs/
+.vscode/
+*.user
+*.suo
