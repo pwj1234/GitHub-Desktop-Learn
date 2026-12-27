@@ -22,6 +22,18 @@ bool divide(int a, int b, int& result) {
 	return true;
 }
 
+// 计算 base 的 exp 次幂（exp < 0 时返回 0）
+long long power(int base, int exp) {
+	if (exp < 0) {
+		return 0;
+	}
+	long long result = 1;
+	for (int i = 0; i < exp; ++i) {
+		result *= base;
+	}
+	return result;
+}
+
 int main(int argc, char* argv[]) {
 	std::cout << "=== C++ Calculator Demo v2 ===\n";
 
@@ -44,5 +56,7 @@ int main(int argc, char* argv[]) {
 	else {
 		std::cout << a << " / " << b << " = error: division by zero\n";
 	}
+
+	std::cout << a << " ^ " << b << " = " << power(a, b) << '\n';
 	return 0;
 }
