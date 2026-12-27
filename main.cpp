@@ -1,6 +1,6 @@
 #include <iostream>
 #include <string>
-
+std::cout << "=== C++ Calculator Demo v3 (main) ===\n";
 int add(int a, int b) {
 	return a + b;
 }
